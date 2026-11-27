@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h2{
+            color: red;
+        }
+        #one{
+            color: blueviolet;
+        }
+        .Z{
+            color: green;
+        }
+        #parent{
+            width: 200px;
+            height: 160px;
+            background-color: green;
+        }
+        #child{
+            width: 100%;
+            height: 67%;
+            background-color: white;
+        }
+        #grandchild{
+            width: 100%;
+            height: 48%;
+            background-color: orange;
+        }
+        #bchild{
+            width: 60%;
+            height: 50%;
+            
+        }
+        li{
+            font-size: 16rem;
+        }
+    </style>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <h1 style="color: aqua;">HELLO</h1>
+    <h2>How are you?</h2>
+    <h3>Good?</h3>
+    <h4 id="one" class="Z">I'm fine!</h4>
+    <h4 class="Z">AAA</h4>
+    <h4>BBB</h4>
+    <div id="parent">
+        
+            <div id="child">
+                <div id="grandchild"></div>
+            </div>
+            
+            <div id="bchild"></div>
+       
+     </div>
+     <ol>
+     <li>IRON MAN</li>
+     <ul>
+        <li>
+            <ol>
+        <li>iron man 1</li>
+        <li>iron man 2</li>
+        <li>iron man 3</li>
+            </ol>
+        </li>
+     </ul>
+     <li>SPIDER-MAN</li>
+     <ul>
+        <li>
+            <ol>
+        <li>spider man 1</li>
+        <li>spider man 2</li>
+        <li>spider man 3</li>
+            </ol>
+        </li>
+     </ul>
+    </ol>
+</body>
+</html>

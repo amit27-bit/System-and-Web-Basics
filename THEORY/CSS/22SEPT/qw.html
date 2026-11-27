@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #main{
+            height: 1000px;
+            border: 2px solid;
+            
+
+        }
+        #main:hover .zero{
+            margin-left: 1350px;
+            border-radius: 50%;
+        }
+        .zero{
+            height: 100px;
+            width: 100px;
+            transition: 3s;
+            
+        }
+        #one{
+            background-color: aqua;
+            transition-timing-function: linear;
+        }
+         #two{
+            background-color: rgb(33, 61, 203);
+            transition-timing-function: step-end;
+        }
+         #three{
+            background-color: rgb(27, 203, 48);
+            transition-timing-function: ease-out;
+        }
+         #four{
+            background-color: rgb(189, 151, 26);
+            transition-timing-function: ease-in-out;
+        }
+         #five{
+            background-color: rgb(106, 20, 153);
+            transition-timing-function: ease-in;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div id="one" class="zero"></div>
+        <div id="two" class="zero"></div>
+        <div id="three" class="zero"></div>
+        <div id="four" class="zero"></div>
+        <div id="five" class="zero"></div>
+    </div>
+</body>
+</html>

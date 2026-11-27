@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr= [1,2,3,4,5,6]
+        console.log(arr.length);
+        arr.push(7) //puts the element at the end of the array
+        console.log(arr);
+        arr.pop() //removes the element at the end of the array
+        console.log(arr);
+        arr.unshift(0) //puts the element at the start of the array
+        console.log(arr);
+        arr.shift() //removes the element at the start of the array
+        console.log(arr);
+
+        let arr1=[[1,5],[1,6]]
+        arr1.push([2,5])
+        console.log(arr1);
+
+        function sum(a,b){
+            console.log(a+b);
+            console.log(a-b);
+            console.log(a*b);
+            console.log(a/b);
+            console.log(a%b);
+        }
+        sum(22,7)
+
+        function find(target){
+            let arr2=[4,2,3,4,5,6]
+            for(let i=0; i<arr.length; i++){
+                if(arr2[i]==target){
+                    console.log(i);
+                    break;
+                }
+            }
+        }
+        find(4)
+
+        function word(){
+            return "hello, how are you?"
+        }
+        console.log(word());
+
+        function pattern(n){
+            for(let i=1; i<=n; i++){
+                let star= " "
+                for(let j=1; j<=i; j++){
+                    star= star+"*"
+                }
+                console.log(star);
+            }
+        }
+        pattern(5)
+
+        var print=()=>{
+            console.log("hii");
+        }
+        print()
+    </script>
+</body>
+</html>

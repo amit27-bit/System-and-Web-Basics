@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            perspective: 1000px;
+        }
+        #main{
+            height: 500px;
+            width: 300px;
+            color: white;
+            margin: 50px auto;
+            position: relative;
+            transition: 3s;
+            transform-style: preserve-3d;
+            box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+
+        }
+        #main:hover{
+            transform: rotateY(180deg);
+        }
+        #one{
+            height: 250px;
+            width: 300px;
+            background-color: blue;
+           position: absolute;
+           z-index: 1;
+           backface-visibility: hidden;
+           
+            
+        }
+        #two{
+            height: 250px;
+            width: 300px;
+            background-color: red;
+            position: absolute;
+            transform: rotateY(180deg);
+           
+        }
+       
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div id="one"><img height="250" width="300px" src="https://images.unsplash.com/photo-1732979887681-6d8d139d84be?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDh8Q0R3dXdYSkFiRXd8fGVufDB8fHx8fA%3D%3D" alt="Image 1"></div>
+        <div id="two"><img height="250" width="300px" src="https://plus.unsplash.com/premium_photo-1706569656441-9e8bbfa63c3b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDl8Q0R3dXdYSkFiRXd8fGVufDB8fHx8fA%3D%3D" alt="Image 2"></div>
+        
+            
+    </div>
+</body>
+</html>

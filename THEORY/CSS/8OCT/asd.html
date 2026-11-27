@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        #main{
+            margin-left: 200px;
+            margin-right: 200px;
+            height: 100%;
+            /* width: 100%; */
+            border: 1px solid black;
+            color: white;
+           
+           
+            
+        }
+        #one{
+            height: 100px;
+            width: 400px;
+            border: 1px solid black;
+            text-align: center;
+        }
+        #two{
+            height: 300px;
+            width: 100%;
+            border: 1px solid black;
+            /* text-align: center; */
+            
+        }
+        #parent{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+        }
+        #three{
+            height: 300px;
+            width: 500px;
+            border: 1px solid black;
+            /* text-align: center; */
+            margin: auto;
+        }
+        #four{
+            height: 300px;
+            width: 500px;
+            border: 1px solid black;
+            /* text-align: center; */
+            margin: auto;
+        }
+        #five{
+            height: 300px;
+            width: 500px;
+            border: 1px solid black;
+            /* text-align: center; */
+            margin: auto;
+        }
+        #six{
+            height: 300px;
+            width: 500px;
+            border: 1px solid black;
+            /* text-align: center; */
+            margin: auto;
+        }
+        img{
+            border-radius: 15px;
+        }
+        img:hover{
+            transform: scale(1.05);
+            transition: 1s;
+        }
+        .image{
+            opacity: 1;
+        }
+        .image:hover{
+            opacity: 0.7;
+        }
+        h1{
+            opacity: 0;
+            
+        }
+        .image:hover h1{
+            transform: translate(30px,-90px);
+            opacity: 1;
+            transition: 1s;
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div id="one">
+        <h4>AI PHONE TRANSITION</h4>
+        <h2>MOMENTS.</h2>
+        <h4>A BEAUTIFUL EXPERIENCE TO ENJOY</h4>
+        </div>
+        <br><br><br>
+
+
+        <div id="two" class="image">
+            <img src="https://plus.unsplash.com/premium_photo-1790699306291-9141a5e36cee?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDF8NnNNVmpUTFNrZVF8fGVufDB8fHx8fA%3D%3D" alt="" height="100%" width="100%">
+            <h1>SAFARI</h1>
+        </div>
+        <br><br>
+
+
+
+        <div id="parent">
+         <div id="three" class="image">
+            <img src="https://plus.unsplash.com/premium_photo-1791203241194-26c681c471f9?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDV8NnNNVmpUTFNrZVF8fGVufDB8fHx8fA%3D%3D" alt="" height="100%" width="100%">
+            <h1>MISTY</h1>
+        </div>
+        
+
+         <div id="four" class="image">
+            <img src="https://images.unsplash.com/photo-1791081968108-7bdd2b820f65?w=306&dpr=2&h=306&auto=format&fit=crop&q=60&ixid=M3wxMjA3fDB8MXx0b3BpY3x8NnNNVmpUTFNrZVF8fHx8fDJ8fDE3OTE0MzQxMzN8&ixlib=rb-4.1.0" alt="" height="100%" width="100%">
+            <h1>ENCLAVE</h1>
+        </div>
+        
+
+         <div id="five" class="image">
+            <img src="https://images.unsplash.com/photo-1790180032080-e730ca504a99?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDExfDZzTVZqVExTa2VRfHxlbnwwfHx8fHw%3D" alt="" height="100%" width="100%">
+            <h1>RIDGE</h1>
+        </div>
+        
+
+         <div id="six" class="image">
+            <img src="https://images.unsplash.com/photo-1791115105982-52a387f763ad?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDIwfDZzTVZqVExTa2VRfHxlbnwwfHx8fHw%3D" alt="" height="100%" width="100%">
+            <h1>EVEREST</h1>
+        </div>
+        </div>
+
+
+
+
+    </div>
+
+</body>
+</html>

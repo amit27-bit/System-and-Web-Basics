@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        #main{
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #calc{
+            height: 600px;
+            width: 600px;
+            border: 2px solid black;
+            border-radius: 20px;
+        }
+        #calc input{
+            border-radius: 20px;
+        }
+        input{
+            height: 19%;
+            width: 98.7%;
+            text-align: center;
+            font-size: xx-large;
+        }
+        #btn{
+            height: 80%;
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(5, 1fr);
+        }
+        #btn button{
+            border-radius: 20px;
+        }
+        /* #zero{
+            grid-column-start: 1;
+            grid-column-end: 3;
+        } */
+    </style>
+
+</head>
+<body>
+    <div id="main">
+        <div id="calc">
+        <input/>
+        <div id="btn">
+            <button>CLEAR</button>
+            <button>**</button>
+            <button>%</button>
+            <button>/</button>
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button>*</button>
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button>-</button>
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>+</button>
+            <button id="zero">0</button>
+            <button>.</button>
+            <button>BACKSPACE</button>
+            <button>=</button>
+        </div>
+        </div>
+    </div>
+
+    <script>
+        let inp= document.querySelector('input')
+        let buttons= document.querySelectorAll('button')
+        for(let btn of buttons){
+            btn.addEventListener("click",function(){
+                let text= btn.innerText
+                if(text==='CLEAR'){
+                    inp.value=""
+                }
+                else if(text==="="){
+                    inp.value=eval(inp.value)
+                }
+                else if(text==="BACKSPACE"){
+                    inp.value=inp.value.slice(0,-1)
+                }
+                else{
+                    inp.value+=text
+                }
+            })
+        }
+    </script>
+
+</body>
+</html>

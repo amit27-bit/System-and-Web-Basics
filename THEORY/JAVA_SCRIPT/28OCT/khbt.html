@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="one" class="two">hello</h2>
+    <h2 id="one" class="two">#hello#</h2>
+    <button>CLICK ME!!!</button>
+    <script> //can manipulate html and css using javascript without messing with them in their own code
+        let h1= document.getElementById("one")
+        h1.style.color="red"
+        h1.innerText="byeee!!!"
+
+        let h2= document.getElementsByClassName("two")
+        h2[0].style.color="blue" //for class all data are put into array so we have to access the array hence the element at 0th index
+        for(let i of h2){
+            i.style.color="purple"
+        }
+        
+        let h3= document.querySelector("#one") //# for id and . for class
+        h3.style.color="green"
+
+        let h4= document.querySelectorAll("#one") //if we use all , it becomes an array and therefore we have to use a loop 
+        for(let i of h4){
+            i.style.color="orange"
+        }
+
+        let h5= document.querySelector("h2")
+        h2.innerText= "byeeee???"
+        // console.log(h2.innerText);
+
+        let btn= document. querySelector("button")
+        btn.style.borderRadius="8px"
+        let body= document.querySelector("body")
+        // btn.onclick= function(){
+        //     body.style.background="linear-gradient(90deg, blue, yellow)"
+        //     body.style.transition="5s"
+        // }
+        
+        let a= true
+        btn.onclick= function(){
+            if(a){
+                body.style.background="linear-gradient(90deg, blue, yellow)"
+                a= false
+            }
+            else{
+                body.style.background="linear-gradient(90deg, red, purple)"
+                a= true
+            }
+        }
+        </script>
+</body>
+</html>

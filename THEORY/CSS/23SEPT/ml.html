@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        div{
+            height: 100px;
+            width: 100px;
+            background-color: aqua;
+            margin: 50px auto;
+            
+        }
+        div:hover{
+            animation-name: anime;
+            animation-duration: 10s;
+        }
+        @keyframes anime {
+            0%{
+                background-color: rgb(34, 43, 214);
+                border-radius: 50%;
+                transform: rotate(0deg);
+            }
+            25%{
+                height: 100vh;
+                width: 100vw;
+                background-color: rgb(49, 208, 28);
+                transform: rotate(90deg);
+            }
+            50%{
+                height: 100vh;
+                width: 100vw;
+                background-color: rgb(242, 255, 99);
+                transform: rotate(180deg);
+            }
+            75%{
+                height: 100vh;
+                width: 100vw;
+                background-color: rgb(241, 21, 21);
+                transform: rotate(270deg);
+            }
+            100%{
+                height: 100vh;
+                width: 100vw;
+                background-color: rgb(252, 252, 252);
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div><img height="100%" width="100%" src="https://plus.unsplash.com/premium_photo-1789615741583-d4e66a83edb9?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDEzfENEd3V3WEpBYkV3fHxlbnwwfHx8fHw%3D" alt="Your Image"></div>
+</body>
+</html>

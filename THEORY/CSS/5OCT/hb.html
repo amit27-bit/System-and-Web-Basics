@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            background-color: black;
+        }
+        div{
+            height: 50px;
+            width: 50px;
+             display: flex;
+            display: inline-block;
+            /* border: 2px solid black; */
+            border-radius: 50%;
+            position: relative;
+            left: 650px;
+            top: 350px;
+            margin: 10px auto;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+           
+            justify-content: center;
+            transition-timing-function: ease-in ;
+            animation-name: anime;
+            animation-duration: 1.8s;
+            
+        }
+        #one{
+            background: linear-gradient( aqua,blue);
+            animation-delay: 0s;
+        }
+        #two{
+            background: linear-gradient( red,orange);
+            animation-delay: 250ms;
+        }
+        #three{
+            background: linear-gradient( yellow,green);
+            animation-delay: 550ms;
+        }
+        @keyframes anime {
+            0%{
+                
+               transform: translateY(0px) scale(1);
+                
+                opacity: 0.4;
+            }
+            50%{
+                    transform: translateY(20px) scale(1.2);
+                    
+                    opacity: 0.6;
+            }
+            
+            100%{
+                
+                
+                transform: translateY(0px) scale(1); 
+                
+                 opacity: 0.8;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="one"></div>
+    <div id="two"></div>
+    <div id="three"></div>
+</body>
+</html>
