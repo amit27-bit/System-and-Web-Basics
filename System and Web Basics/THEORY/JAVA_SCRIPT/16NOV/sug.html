@@ -44,6 +44,7 @@
                 <button style="height:30px; width:50px;">ADD</button>
             </div>
             
+            
         </div>
     </div>
 
@@ -51,6 +52,7 @@
         let inp= document.querySelector('input')
         let btn= document.querySelector('button')
         let body= document.querySelector('body')
+        
         btn.onclick= function(){
             let li= document.createElement('h2')
             li.innerText= inp.value
@@ -61,6 +63,7 @@
             li.addEventListener('click',()=>{
                 li.style.color="red"
             })
+            
         }
         
     </script>
