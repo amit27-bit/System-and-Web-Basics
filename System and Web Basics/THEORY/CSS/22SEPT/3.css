@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#timing-track-container {
+    height: 1000px;
+    border: 2px solid #09090b;
+    padding: 20px;
+    background-color: #f8fafc;
+}
+
+#timing-track-container:hover .timing-runner {
+    margin-left: 1350px;
+    border-radius: 50%;
+}
+
+.timing-runner {
+    height: 100px;
+    width: 100px;
+    transition: margin-left 3s, border-radius 3s;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+#runner-linear {
+    background-color: aqua;
+    transition-timing-function: linear;
+}
+
+#runner-step-end {
+    background-color: rgb(33, 61, 203);
+    transition-timing-function: step-end;
+}
+
+#runner-ease-out {
+    background-color: rgb(27, 203, 48);
+    transition-timing-function: ease-out;
+}
+
+#runner-ease-in-out {
+    background-color: rgb(189, 151, 26);
+    transition-timing-function: ease-in-out;
+}
+
+#runner-ease-in {
+    background-color: rgb(106, 20, 153);
+    transition-timing-function: ease-in;
+}

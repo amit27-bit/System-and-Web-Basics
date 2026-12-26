@@ -1,0 +1,19 @@
+#fixed-badge {
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    position: fixed;
+    top: 50px;
+    left: 50px;
+    border-radius: 12px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+.article-body {
+    line-height: 1.7;
+    font-size: 1.05rem;
+    font-family: system-ui, -apple-system, sans-serif;
+    max-width: 72ch;
+    margin: 48px auto 48px 280px;
+    color: #1f2937;
+}

@@ -1,0 +1,71 @@
+/* 1.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.site-header {
+    display: flex;
+    height: 60px;
+    background-color: beige;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.brand-logo {
+    text-decoration: none;
+    color: blue;
+    font-size: xx-large;
+}
+
+.primary-nav {
+    display: flex;
+    gap: 30px;
+}
+
+.primary-nav a {
+    text-decoration: none;
+    color: black;
+    font-size: larger;
+}
+
+#portfolio-main {
+    display: flex;
+}
+
+.hero-panel {
+    margin: auto;
+    margin-top: 60px;
+    height: 600px;
+    width: 45%;
+    border: 2px solid black;
+}
+
+.hero-panel--content {
+    display: flex;
+}
+
+#hero-copy-block {
+    margin: 10px;
+    margin-top: 100px;
+    gap: 20px;
+    align-items: center;
+    font-size: larger;
+}
+
+.hero-role-highlight {
+    color: red;
+    font-style: italic;
+}
+
+.hero-summary {
+    text-align: center;
+}
+
+.cta-button {
+    height: 60px;
+    width: 140px;
+    border-radius: 10%;
+    background-color: orangered;
+}

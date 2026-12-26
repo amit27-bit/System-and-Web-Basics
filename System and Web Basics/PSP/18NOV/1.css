@@ -1,0 +1,79 @@
+/* 1.css */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+#kit-title {
+    text-align: center;
+    color: red;
+}
+
+#kit-viewport {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#kit-panel {
+    height: 400px;
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 14px;
+}
+
+#pads-container {
+    height: 100%;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+button {
+    height: 150px;
+    width: 150px;
+    cursor: pointer;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+}
+
+#pad-guitar {
+    background-image: url(./images/image.png);
+    background-size: cover;
+}
+
+#pad-trumpet {
+    background-image: url(./images/image\ copy.png);
+    background-size: cover;
+}
+
+#pad-piano {
+    background-image: url(./images/image\ copy\ 2.png);
+    background-size: cover;
+}
+
+#pad-violin {
+    background-image: url(./images/image\ copy\ 3.png);
+    background-size: cover;
+}
+
+#pad-drums {
+    background-image: url(./images/image\ copy\ 4.png);
+    background-size: cover;
+}
+
+#pad-saxophone {
+    background-image: url(./images/image\ copy\ 5.png);
+    background-size: cover;
+}

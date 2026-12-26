@@ -1,0 +1,49 @@
+body {
+    perspective: 1000px;
+}
+
+#flip-card {
+    height: 500px;
+    width: 300px;
+    color: #ffffff;
+    margin: 50px auto;
+    position: relative;
+    transition: transform 3s ease;
+    transform-style: preserve-3d;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset,
+                rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset,
+                rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset,
+                rgba(0, 0, 0, 0.06) 0px 2px 1px,
+                rgba(0, 0, 0, 0.09) 0px 4px 2px,
+                rgba(0, 0, 0, 0.09) 0px 8px 4px,
+                rgba(0, 0, 0, 0.09) 0px 16px 8px,
+                rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+
+#flip-card:hover {
+    transform: rotateY(180deg);
+}
+
+.card-face {
+    height: 250px;
+    width: 300px;
+    position: absolute;
+}
+
+.card-face__image {
+    height: 250px;
+    width: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+#card-face-front {
+    background-color: blue;
+    z-index: 1;
+    backface-visibility: hidden;
+}
+
+#card-face-back {
+    background-color: red;
+    transform: rotateY(180deg);
+}

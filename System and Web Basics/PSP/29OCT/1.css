@@ -1,0 +1,204 @@
+/* 1.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* background: linear-gradient(45deg, rgb(169, 169, 238), rgb(243, 243, 203)); */
+}
+
+#top-nav {
+    width: 100%;
+    height: 100px;
+    /* border: 2px solid; */
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    padding: 30px;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+#brand-mark {
+    height: 100%;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    font-size: xx-large;
+}
+
+#nav-links {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 40%;
+    font-size: x-large;
+}
+
+#nav-actions {
+    height: 100%;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+#talk-cta-btn {
+    height: 50px;
+    width: 100px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+#availability-pill {
+    height: 20px;
+    width: 150px;
+    border-radius: 10px;
+    border: none;
+}
+
+span {
+    color: orange;
+    font-size: xx-large;
+}
+
+#hero-headline {
+    height: 40%;
+    width: 100%;
+    /* background-color: aqua; */
+    flex-direction: column;
+    align-items: center;
+    font-size: xx-large;
+}
+
+.role-accent {
+    color: orange;
+}
+
+#hero-content-col {
+    height: 700px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.hero-description {
+    margin-top: 16px;
+}
+
+#hero-cta-group {
+    height: 10%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#contact-cta-btn {
+    background-color: lightblue;
+    border: none;
+    height: 30px;
+    width: 40%;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#showcase-cta-btn {
+    /* background-color: blue; */
+    border: none;
+    height: 30px;
+    width: 40%;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#hero-visual-col {
+    height: 700px;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#amoeba-shape {
+    background-color: rgb(51, 87, 248);
+    height: 400px;
+    width: 400px;
+    border-radius: 15% 45% 32% 23%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#amoeba-shape:hover {
+    transform: rotate(360deg);
+    transition: 6s;
+}
+
+#portrait-card:hover {
+    transform: rotate(-360deg);
+    transition: 6s;
+}
+
+#hero-layout {
+    width: 100%;
+    height: 800px;
+    display: flex;
+    flex-direction: row;
+}
+
+#portrait-card {
+    height: 350px;
+    width: 250px;
+    background-color: rgb(189, 237, 92);
+    border-radius: 35% 35% 0% 0%;
+}
+
+.ticker-viewport {
+    height: 60px;
+    width: 100vw;
+    background-color: black;
+    color: white;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.ticker-track {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    animation-name: ticker-scroll;
+    animation-duration: 9s;
+    animation-iteration-count: infinite;
+}
+
+.ticker-item {
+    height: 20px;
+    width: 150px;
+}
+
+@keyframes ticker-scroll {
+    0% {
+        transform: translateX(0%);
+    }
+    /* 50% {
+        transform: translateX(-50%);
+    } */
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.work-header {
+    height: 300px;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    font-family: system-ui, -apple-system, sans-serif;
+}

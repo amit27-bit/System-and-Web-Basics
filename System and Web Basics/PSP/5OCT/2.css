@@ -1,0 +1,59 @@
+/* 2.css */
+body {
+    margin: 0px auto;
+    padding: 0px;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+#top-banner {
+    height: 100px;
+    width: 100%;
+    background-color: black;
+    text-align: center;
+    line-height: 100px;
+    color: white;
+}
+
+#nav-bar {
+    display: flex;
+    height: 100px;
+    width: 100%;
+    background-color: lightgray;
+    text-align: center;
+}
+
+#nav-left,
+#nav-brand,
+#nav-right {
+    display: flex;
+    height: 100%;
+    width: 33%;
+    margin: 0px auto;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#hero-section {
+    position: relative;
+    height: 900px;
+    width: 100%;
+    display: flex;
+    background-color: whitesmoke;
+    margin: 0px auto;
+    overflow: hidden;
+}
+
+#hero-vehicle-image {
+    object-fit: cover;
+}
+
+#hero-spacer {
+    display: flex;
+}
+
+#hero-overlay-caption {
+    position: absolute;
+    bottom: 32px;
+    left: 32px;
+    color: white;
+}

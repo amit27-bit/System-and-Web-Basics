@@ -1,0 +1,42 @@
+.greeting-hero {
+    color: aqua;
+}
+
+h2 {
+    color: red;
+}
+
+#status-message {
+    color: blueviolet;
+}
+
+.status-badge {
+    color: green;
+}
+
+#flag-card {
+    width: 200px;
+    height: 160px;
+    background-color: green;
+}
+
+#flag-upper-band {
+    width: 100%;
+    height: 67%;
+    background-color: white;
+}
+
+#flag-top-stripe {
+    width: 100%;
+    height: 48%;
+    background-color: orange;
+}
+
+#flag-lower-band {
+    width: 60%;
+    height: 50%;
+}
+
+li {
+    font-size: 16rem;
+}
