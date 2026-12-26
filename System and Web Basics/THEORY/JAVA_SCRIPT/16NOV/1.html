@@ -3,69 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        body{
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        #main{
-            height: 100vh;
-            width: 100vw;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background-color: rgb(164, 164, 165);
-        }
-        #box{
-            height: 600px;
-            width: 600px;
-            border: 2px solid black;
-            border-radius: 12px;
-            background-color: aqua;
-        }
-        #action{
-            height: 550px;
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            align-items: baseline;
-        }
-    </style>
+    <title>To Do List</title>
+    <link rel="stylesheet" href="./1.css">
 </head>
 <body>
-
-    <div id="main">
-        <div id="box">
+    <div id="workspace-backdrop">
+        <div id="todo-card">
             <center><h1>TO DO LIST</h1></center>
-            <div id="action">
-                <input/>
-                <button style="height:30px; width:50px;">ADD</button>
+            <div id="todo-controls">
+                <input id="task-input" placeholder="Add a task...">
+                <button id="add-task-btn" class="add-button">ADD</button>
             </div>
-            
-            
         </div>
     </div>
 
-    <script>
-        let inp= document.querySelector('input')
-        let btn= document.querySelector('button')
-        let body= document.querySelector('body')
-        
-        btn.onclick= function(){
-            let li= document.createElement('h2')
-            li.innerText= inp.value
-            body.append(li)
-            // li.addEventListener('click',()=>{
-            //     li.remove()
-            // })
-            li.addEventListener('click',()=>{
-                li.style.color="red"
-            })
-            
-        }
-        
-    </script>
+    <script src="./1.js"></script>
 </body>
 </html>

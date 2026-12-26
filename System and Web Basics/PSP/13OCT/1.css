@@ -1,0 +1,51 @@
+/* 1.css */
+* {
+    margin: 20px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.marquee-viewport {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 200px;
+    width: 100%;
+    border: 2px solid black;
+    background-color: lightblue;
+    margin: 0px;
+    overflow: hidden;
+}
+
+.marquee-track {
+    width: 200%;
+    display: flex;
+}
+
+.marquee-group {
+    display: flex;
+    width: max-content;
+    overflow-x: auto;
+    animation: marquee-scroll 0.1s linear infinite;
+}
+
+.marquee-node {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    transform: rotate(360deg);
+}
+
+@keyframes marquee-scroll {
+    from {
+        transform: translateX(0%);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.marquee-viewport:hover .marquee-group {
+    animation-play-state: paused;
+}

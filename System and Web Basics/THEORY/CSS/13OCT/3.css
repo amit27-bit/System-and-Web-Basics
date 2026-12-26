@@ -1,0 +1,60 @@
+.overview-page {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+.overview-navbar {
+    box-shadow: 0 6px 20px rgba(13, 110, 253, 0.2);
+}
+
+.hero-banner {
+    width: 100%;
+    max-height: 620px;
+    object-fit: cover;
+    display: block;
+}
+
+.overview-section {
+    margin: 20px;
+    padding: 24px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+}
+
+.overview-heading {
+    letter-spacing: 0.06em;
+    margin-bottom: 16px;
+}
+
+.overview-image {
+    height: 600px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.details-accordion {
+    margin: 120px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+}
+
+.gallery-carousel {
+    margin: 140px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 14px 36px rgba(15, 23, 42, 0.12);
+}
+
+.gallery-slide__img {
+    max-height: 560px;
+    object-fit: cover;
+}
+
+.gallery-caption {
+    background-color: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(6px);
+    border-radius: 10px;
+    padding: 12px 18px;
+}

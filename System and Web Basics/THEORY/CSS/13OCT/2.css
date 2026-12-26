@@ -1,0 +1,32 @@
+.showcase-page {
+    background-color: #090d16;
+}
+
+.showcase-navbar {
+    box-shadow: 0 8px 24px rgba(13, 110, 253, 0.25);
+}
+
+.showcase-slide {
+    position: relative;
+}
+
+.showcase-slide::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(9, 13, 22, 0.15) 35%, rgba(9, 13, 22, 0.78) 100%);
+    pointer-events: none;
+}
+
+.showcase-slide__img {
+    height: 700px;
+    object-fit: cover;
+}
+
+.showcase-caption {
+    z-index: 2;
+    padding: 1rem 1.5rem;
+    border-radius: 0.75rem;
+    background-color: rgba(9, 13, 22, 0.62);
+    backdrop-filter: blur(6px);
+}

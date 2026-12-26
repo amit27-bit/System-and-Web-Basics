@@ -1,0 +1,15 @@
+#box-container {
+    height: 300px;
+    width: 300px;
+    border: 2px solid red;
+    margin: 10px auto;
+    position: relative;
+}
+
+#inner-box {
+    height: 50px;
+    width: 50px;
+    background-color: blue;
+    margin: 20px;
+    position: absolute;
+}

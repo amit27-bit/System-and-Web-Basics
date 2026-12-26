@@ -1,0 +1,29 @@
+* {
+    margin-top: 0;
+    margin-left: 0;
+}
+
+.position-tile {
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    position: relative;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+#tile-aqua {
+    background-color: aqua;
+}
+
+#tile-violet {
+    background-color: blueviolet;
+}
+
+.position-tile--offset {
+    top: 100px;
+}
+
+#tile-coral {
+    background-color: coral;
+}

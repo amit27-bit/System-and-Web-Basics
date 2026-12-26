@@ -1,0 +1,24 @@
+.position-tile {
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+#tile-cyan {
+    background-color: cyan;
+}
+
+#tile-chartreuse {
+    background-color: chartreuse;
+}
+
+.position-tile--absolute {
+    position: absolute;
+    top: 58px;
+}
+
+#tile-orchid {
+    background-color: darkorchid;
+}

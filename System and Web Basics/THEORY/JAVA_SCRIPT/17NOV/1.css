@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+#calculator-backdrop {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0f172a;
+}
+
+#calculator-shell {
+    height: 600px;
+    width: 600px;
+    border: 2px solid #1e293b;
+    border-radius: 20px;
+    background-color: #111827;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.45);
+}
+
+#calculator-shell input {
+    border-radius: 20px;
+}
+
+#calculator-display {
+    height: 19%;
+    width: 98.7%;
+    text-align: center;
+    font-size: xx-large;
+    background-color: #090d16;
+    color: #f8fafc;
+    border: 1px solid #334155;
+}
+
+#calculator-keypad {
+    height: 80%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+
+#calculator-keypad button {
+    border-radius: 20px;
+}
+
+.calc-key {
+    border: 1px solid #334155;
+    background-color: #1e293b;
+    color: #f8fafc;
+    font-size: 1.15rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.12s ease;
+}
+
+.calc-key:hover {
+    background-color: #334155;
+    transform: translateY(-1px);
+}
+
+.calc-key--operator {
+    background-color: #1d4ed8;
+}
+
+.calc-key--operator:hover {
+    background-color: #2563eb;
+}
+
+.calc-key--action {
+    background-color: #3f3f46;
+}
+
+.calc-key--action:hover {
+    background-color: #52525b;
+}
+
+.calc-key--equals {
+    background-color: #059669;
+}
+
+.calc-key--equals:hover {
+    background-color: #10b981;
+}
+
+/* #key-zero {
+    grid-column-start: 1;
+    grid-column-end: 3;
+} */

@@ -1,23 +1,15 @@
-let taskInput= document.getElementById("in")
-let addTask= document.getElementById("click")
-let taskList= document.getElementById("list")
+const taskInput = document.getElementById("task-input");
+const addTaskButton = document.getElementById("add-task-btn");
+const taskList = document.getElementById("task-list");
 
-addTask.addEventListener("click", function(){
-    let task= taskInput.value;
-    let li= document.createElement('li')
-    li.textContent = task;
+addTaskButton.addEventListener("click", function () {
+    const taskText = taskInput.value;
+    const taskItem = document.createElement("li");
+    taskItem.textContent = taskText;
 
-    let del= document.createElement('delete')
-    del.textContent = delete
+    const deleteControl = document.createElement("delete");
+    deleteControl.textContent = "delete";
 
-
-
-
-    taskList.appendChild(li)
-    taskList.appendChild(del)
-
-
-
-
-
-})
+    taskList.appendChild(taskItem);
+    taskList.appendChild(deleteControl);
+});

@@ -1,0 +1,46 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0b1120;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.badge-card {
+    height: 500px;
+    width: 300px;
+    border: 2px solid #38bdf8;
+    transition: transform 2s ease, box-shadow 0.4s ease;
+    background: linear-gradient(180deg, #22d3ee 0%, aqua 100%);
+    border-radius: 10%;
+    overflow: hidden;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.badge-card__header {
+    height: 200px;
+    background: linear-gradient(135deg, #2563eb, blue);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.badge-card__title {
+    transition: transform 3s ease, letter-spacing 0.4s ease;
+    text-align: center;
+    margin: 0;
+    letter-spacing: 0.04em;
+}
+
+.badge-card:hover {
+    transform: rotate(360deg);
+    box-shadow: 0 24px 52px rgba(56, 189, 248, 0.32);
+}
+
+.badge-card__title:hover {
+    transform: rotate(360deg);
+    letter-spacing: 0.1em;
+}

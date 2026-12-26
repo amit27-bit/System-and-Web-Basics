@@ -1,0 +1,33 @@
+#banner-text-input {
+    height: 30px;
+    width: 170px;
+    border-radius: 4px;
+    border-color: blueviolet;
+    padding: 0 8px;
+}
+
+.submit-action {
+    height: 30px;
+    width: 120px;
+    border-radius: 6px;
+    border-color: blueviolet;
+    background-color: #ffffff;
+    cursor: pointer;
+}
+
+.banner-heading {
+    color: blue;
+}
+
+.banner-heading:hover {
+    transform: rotateY(90deg);
+    transition: transform 5s ease;
+}
+
+#slideshow-image {
+    border: 2px solid blueviolet;
+    border-radius: 6px;
+    object-fit: cover;
+    display: block;
+    margin-top: 12px;
+}

@@ -1,28 +1,28 @@
-let canvas= document.querySelector("canvas")
-let pen= canvas.getContext("2d")
-let arr=[[0,0]]
-let cell=50
+const gameCanvas = document.querySelector("#game-canvas");
+const canvasContext = gameCanvas.getContext("2d");
 
-function shape(){
-    pen.clearRect(0,0,1200,600)
-    for(let i of arr){
-        pen.fillStyle="blue"
-        pen.fillRect(i[0],i[1],cell,cell)
+const snakeSegments = [[0, 0]];
+const cellSize = 50;
+
+function drawSnake() {
+    canvasContext.clearRect(0, 0, 1200, 600);
+    for (const segment of snakeSegments) {
+        canvasContext.fillStyle = "blue";
+        canvasContext.fillRect(segment[0], segment[1], cellSize, cellSize);
     }
 }
 
-function update(){
-    
-    let headX= arr[arr.length-1][0]
-    let headY= arr[arr.length-1][1]
-    let newX= headX + cell
-    let newY= headY
-    arr.push([newX,newY])
-    arr.shift()
-    
+function advanceSnake() {
+    const headX = snakeSegments[snakeSegments.length - 1][0];
+    const headY = snakeSegments[snakeSegments.length - 1][1];
+    const nextX = headX + cellSize;
+    const nextY = headY;
+
+    snakeSegments.push([nextX, nextY]);
+    snakeSegments.shift();
 }
 
-setInterval(()=>{
-    shape()
-    update()
-},500)
+setInterval(() => {
+    drawSnake();
+    advanceSnake();
+}, 500);
